@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHONEHUB | เปรียบเทียบมือถือ</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg:#f7f8fa;
+  --white:#fff;
+  --dark:#171923;
+  --muted:#777e8b;
+  --primary:#635bff;
+  --line:#e9eaf0;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  font-family:'Kanit',sans-serif;
+  background:var(--bg);
+  color:var(--dark);
+}
+
+header {
+  background:white;
+  border-bottom:1px solid var(--line);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.nav {
+  max-width:1150px;
+  margin:auto;
+  padding:17px 22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo {
+  font-size:25px;
+  font-weight:700;
+}
+
+.logo span {
+  color:var(--primary);
+}
+
+nav a {
+  text-decoration:none;
+  color:#555;
+  margin-left:18px;
+  font-size:14px;
+}
+
+nav a:hover {
+  color:var(--primary);
+}
+
+.container {
+  max-width:1150px;
+  margin:auto;
+  padding:35px 22px;
+}
+
+.hero {
+  background:linear-gradient(120deg,#171923,#34315c);
+  color:white;
+  padding:40px;
+  border-radius:22px;
+  margin-bottom:30px;
+}
+
+.hero small {
+  color:#c7c3ff;
+  letter-spacing:2px;
+}
+
+.hero h1 {
+  font-size:32px;
+  margin:12px 0;
+}
+
+.hero p {
+  color:#ccc;
+  line-height:1.8;
+}
+
+.section-title {
+  margin:30px 0 20px;
+}
+
+.section-title p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.compare-box {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:17px;
+  padding:20px;
+}
+
+.table-wrap {
+  overflow-x:auto;
+}
+
+table {
+  width:100%;
+  min-width:650px;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+
+th,td {
+  padding:15px;
+  border-bottom:1px solid var(--line);
+  text-align:center;
+  font-size:14px;
+}
+
+th {
+  background:#f7f8fa;
+}
+
+td:first-child {
+  text-align:left;
+  font-weight:500;
+  background:#fafaff;
+  min-width:140px;
+}
+
+.phone-image {
+  height:150px;
+  width:130px;
+  object-fit:contain;
+}
+
+.phone-name {
+  font-size:17px;
+  font-weight:600;
+}
+
+.price {
+  color:var(--primary);
+  font-size:18px;
+  font-weight:600;
+}
+
+.remove {
+  background:#fff0f0;
+  color:#e44;
+  border:0;
+  padding:7px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  margin-top:8px;
+}
+
+.actions {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+button {
+  font-family:inherit;
+  cursor:pointer;
+}
+
+.action {
+  border:0;
+  background:var(--primary);
+  color:white;
+  padding:12px 20px;
+  border-radius:9px;
+}
+
+.secondary {
+  background:#eeeef3;
+  color:#444;
+}
+
+.empty {
+  text-align:center;
+  padding:50px 15px;
+  color:var(--muted);
+}
+
+.empty div {
+  font-size:55px;
+  margin-bottom:10px;
+}
+
+footer {
+  text-align:center;
+  padding:30px;
+  background:#171923;
+  color:#aaa;
+  font-size:13px;
+  margin-top:50px;
+}
+
+footer b {
+  color:white;
+}
+
+@media(max-width:550px) {
+  .hero {
+    padding:25px;
+  }
+
+  .hero h1 {
+    font-size:25px;
+  }
+
+  nav a {
+    margin-left:8px;
+    font-size:12px;
+  }
+
+  .container {
+    padding:25px 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">PHONE<span>HUB.</span></div>
+
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="phones.html">มือถือ</a>
+      <a href="compare.html">เปรียบเทียบ</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <small>SMARTPHONE COMPARISON</small>
+    <h1>เปรียบเทียบสมาร์ตโฟน</h1>
+    <p>
+      เปรียบเทียบสเปก ราคา และคุณสมบัติของมือถือ
+      เพื่อช่วยให้คุณเลือกสมาร์ตโฟนที่เหมาะสม
+    </p>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>รายการมือถือที่เลือก</h2>
+      <p>สามารถเลือกมือถือเพื่อเปรียบเทียบได้สูงสุด 3 รุ่น</p>
+    </div>
+
+    <div class="compare-box">
+      <div id="comparisonResult"></div>
+
+      <div class="actions">
+        <button class="action" onclick="goPhones()">
+          + เพิ่มมือถือ
+        </button>
+
+        <button class="action secondary" onclick="clearCompare()">
+          ล้างรายการ
+        </button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <b>PHONEHUB.</b><br>
+  เว็บไซต์แนะนำสมาร์ตโฟนเพื่อประกอบการตัดสินใจ<br>
+  © 2026 PHONEHUB. All Rights Reserved.
+</footer>
+
+  <script src="phones-data.js"></script>
+<script>
+  // JavaScript ของหน้า compare.html
+</script>
+  
+<script>
+
+
+
+function money(value) {
+ return value.toLocaleString("th-TH")+" บาท";
+}
+
+function getSelected() {
+ const ids = JSON.parse(
+   localStorage.getItem("compareItems") || "[]"
+ );
+
+ return ids
+   .map(id => phones.find(p => p.id === id))
+   .filter(Boolean);
+}
+
+function renderComparison() {
+ const selected = getSelected();
+ const result = document.getElementById("comparisonResult");
+
+ if(selected.length === 0) {
+   result.innerHTML = `
+     <div class="empty">
+       <div>📱</div>
+       <h3>ยังไม่มีมือถือที่เลือก</h3>
+       <p>กรุณาไปเลือกมือถือจากหน้ารายการมือถือก่อน</p>
+     </div>
+   `;
+   return;
+ }
+
+ const fields = [
+   ["แบรนด์","brand"],
+   ["ชื่อรุ่น","name"],
+   ["ราคา","price"],
+   ["ชิปประมวลผล","cpu"],
+   ["RAM","ram"],
+   ["ความจุ","storage"],
+   ["หน้าจอ","screen"],
+   ["กล้อง","camera"],
+   ["แบตเตอรี่","battery"],
+   ["ระบบปฏิบัติการ","os"],
+   ["เครือข่าย","network"],
+   ["คะแนน","rating"]
+ ];
+
+ let html = `
+ <div class="table-wrap">
+ <table>
+ <tr>
+   <th>รายละเอียด</th>
+ `;
+
+ selected.forEach(p => {
+   html += `
+     <th>
+       <img class="phone-image"
+            src="${p.image}"
+            onerror="this.style.display='none'"
+            alt="${p.name}">
+       <div class="phone-name">${p.name}</div>
+       <button class="remove"
+               onclick="removeCompare(${p.id})">
+         ลบรุ่นนี้
+       </button>
+     </th>
+   `;
+ });
+
+ html += `</tr>`;
+
+ fields.forEach(([label,key]) => {
+   html += `<tr><td>${label}</td>`;
+
+   selected.forEach(p => {
+     const value = key === "price"
+       ? money(p.price)
+       : p[key];
+
+     html += `
+       <td class="${key === 'price' ? 'price' : ''}">
+         ${value}
+       </td>
+     `;
+   });
+
+   html += `</tr>`;
+ });
+
+ html += `</table></div>`;
+
+ result.innerHTML = html;
+}
+
+function removeCompare(id) {
+ let ids = JSON.parse(
+   localStorage.getItem("compareItems") || "[]"
+ );
+
+ ids = ids.filter(x => x !== id);
+
+ localStorage.setItem(
+   "compareItems",
+   JSON.stringify(ids)
+ );
+
+ renderComparison();
+}
+
+function clearCompare() {
+ if(!confirm("ต้องการล้างรายการเปรียบเทียบทั้งหมดหรือไม่?")) {
+   return;
+ }
+
+ localStorage.removeItem("compareItems");
+ renderComparison();
+}
+
+function goPhones() {
+ window.location.href = "phones.html";
+}
+
+renderComparison();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1194 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHONEHUB | เว็บไซต์แนะนำมือถือ</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg: #f7f8fa;
+  --white: #ffffff;
+  --dark: #171923;
+  --muted: #777e8b;
+  --primary: #635bff;
+  --line: #e9eaf0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Kanit', sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+
+button, input, select { font: inherit; }
+
+header {
+  background: rgba(255,255,255,.94);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(12px);
+}
+
+.nav {
+  max-width: 1150px;
+  margin: auto;
+  padding: 17px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.logo span { color: var(--primary); }
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  margin-left: 23px;
+  font-size: 14px;
+}
+
+nav a:hover { color: var(--primary); }
+
+
+/* HERO SECTION */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  max-width: 1150px;
+  min-height: 390px;
+  margin: 35px auto;
+  padding: 65px 60px;
+  border-radius: 28px;
+  background: linear-gradient(120deg,#171923,#34315c);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: #635bff;
+  filter: blur(110px);
+  opacity: .45;
+  right: 10%;
+  top: 10%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 580px;
+}
+
+.hero small {
+  display: inline-block;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.2);
+  padding: 7px 17px;
+  border-radius: 30px;
+  color: #c7c3ff;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(30px,5vw,48px);
+  line-height: 1.3;
+  margin: 20px 0 12px;
+}
+
+.hero p {
+  color: #c7c7d5;
+  line-height: 2;
+  max-width: 510px;
+}
+
+.hero button {
+  margin-top: 25px;
+  border: 0;
+  background: #635bff;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.hero button:hover {
+  background: #817aff;
+  transform: translateY(-4px);
+}
+
+/* PHONE DECORATION */
+
+.hero-visual {
+  position: relative;
+  z-index: 2;
+  width: 270px;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phone {
+  width: 125px;
+  height: 235px;
+  background: linear-gradient(145deg,#8c82ff,#29264e);
+  border: 5px solid #aaa5ff;
+  border-radius: 25px;
+  transform: rotate(-12deg);
+  box-shadow: 0 25px 60px #0006;
+  animation: float 4s ease-in-out infinite;
+  position: relative;
+}
+
+.phone::before {
+  content: "";
+  position: absolute;
+  width: 40px;
+  height: 7px;
+  background: #171923;
+  border-radius: 10px;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.phone::after {
+  content: "PHONEHUB";
+  position: absolute;
+  top: 45%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+}
+
+.phone-orbit {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+}
+
+@keyframes float {
+  0%,100% {
+    transform: translateY(0) rotate(-12deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(-8deg);
+  }
+}
+
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 20px 22px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.section-title h2 { font-size: 27px; }
+
+.section-title p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.toolbar input, .toolbar select {
+  padding: 12px 15px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  outline: none;
+}
+
+.toolbar input {
+  flex: 1;
+  min-width: 190px;
+}
+
+.toolbar input:focus { border-color: var(--primary); }
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: 18px;
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #17192312;
+}
+
+.phone-art {
+  height: 220px;
+  border-radius: 13px;
+  background: linear-gradient(135deg,#f1f0ff,#e8eaf6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 17px;
+  overflow: hidden;
+  padding: 12px;
+}
+
+.phone-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: .3s;
+}
+
+.card:hover .phone-art img {
+  transform: scale(1.05);
+}
+
+.phone-art.image-error::after {
+  content: "📱";
+  font-size: 65px;
+}
+  
+.card .brand {
+  font-size: 12px;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.card h3 {
+  font-size: 19px;
+  margin: 4px 0;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 9px 0;
+}
+
+.specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin: 14px 0;
+}
+
+.spec {
+  background: #f7f8fa;
+  padding: 9px;
+  border-radius: 8px;
+}
+
+.spec small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.spec b { font-size: 13px; }
+
+.card-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.card button {
+  flex: 1;
+  padding: 10px 5px;
+  border-radius: 9px;
+  cursor: pointer;
+  border: 0;
+  background: var(--primary);
+  color: white;
+}
+
+.card button.compare {
+  background: #f0efff;
+  color: var(--primary);
+}
+
+.empty {
+  grid-column: 1/-1;
+  text-align: center;
+  padding: 45px;
+  color: var(--muted);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+  margin: 45px 0;
+}
+
+.feature {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.feature .emoji { font-size: 30px; }
+.feature h3 { margin: 12px 0 5px; }
+.feature p { color: var(--muted); font-size: 13px; line-height: 1.8; }
+
+.compare-section {
+  background: white;
+  padding: 25px;
+  border-radius: 17px;
+  border: 1px solid var(--line);
+  margin: 25px 0 50px;
+}
+
+.compare-section p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 8px 0 15px;
+}
+
+.compare-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.compare-list span {
+  background: #f0efff;
+  color: var(--primary);
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.action {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 17px;
+  cursor: pointer;
+}
+
+.action.secondary {
+  background: #eeeef3;
+  color: #444;
+}
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+  min-width: 500px;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+th { background: #f7f8fa; }
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  background: #171923;
+  color: #aaa;
+  font-size: 13px;
+}
+
+footer b { color: white; }
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: #0008;
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.modal.show {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 550px;
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  margin: auto;
+}
+
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close {
+  border: 0;
+  background: #eee;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.detail-item {
+  background: #f7f8fa;
+  padding: 12px;
+  border-radius: 9px;
+}
+
+.detail-item small {
+  display: block;
+  color: var(--muted);
+}
+
+@media(max-width:800px) {
+  .products { grid-template-columns: repeat(2,1fr); }
+  .hero { margin: 20px 15px; padding: 40px 25px; }
+  .hero-icon { font-size: 90px; }
+}
+
+@media(max-width:550px) {
+  .products { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr; }
+  nav a { margin-left: 10px; font-size: 12px; }
+  .hero-icon { display: none; }
+  .hero { padding: 35px 25px; }
+  .section-title h2 { font-size: 22px; }
+}
+  
+@media(max-width:800px) {
+  .products {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .hero {
+    margin: 20px 15px;
+    padding: 40px 25px;
+  }
+
+  .hero-visual {
+    width: 220px;
+  }
+}
+
+@media(max-width:550px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  nav a {
+    margin-left: 10px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 35px 25px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-visual {
+    height: 220px;
+  }
+
+  .section-title h2 {
+    font-size: 22px;
+  }
+}
+
+/* PHONE IMAGE SLIDER */
+
+.phone-slider-section {
+  max-width: 1100px;
+  margin: 45px auto 60px;
+  padding: 0 20px;
+}
+
+.phone-slider {
+  width: 100%;
+  position: relative;
+}
+
+.phone-slider-main {
+  position: relative;
+  height: 430px;
+  background: transparent;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phone-slider-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.phone-slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #333;
+  font-size: 25px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px #0002;
+}
+
+.phone-slider-arrow.left {
+  left: 15px;
+}
+
+.phone-slider-arrow.right {
+  right: 15px;
+}
+
+.phone-slider-thumbnails {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 15px 2px;
+  scroll-behavior: smooth;
+}
+
+.phone-slider-thumbnails::-webkit-scrollbar {
+  height: 5px;
+}
+
+.phone-slider-thumbnails::-webkit-scrollbar-thumb {
+  background: #aaa;
+  border-radius: 10px;
+}
+
+.phone-thumb {
+  flex: 0 0 100px;
+  height: 95px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background: white;
+  padding: 5px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.phone-thumb.active {
+  border-color: #635bff;
+}
+
+.phone-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media(max-width:700px) {
+  .phone-slider-section {
+    margin: 30px auto 45px;
+    padding: 0 15px;
+  }
+
+  .phone-slider-main {
+    height: 300px;
+  }
+
+  .phone-thumb {
+    flex-basis: 75px;
+    height: 75px;
+  }
+}
+/* MOBILE HORIZONTAL SLIDER */
+
+.products {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 5px 20px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.products::-webkit-scrollbar {
+  height: 6px;
+}
+
+.products::-webkit-scrollbar-thumb {
+  background: #c9c6ff;
+  border-radius: 10px;
+}
+
+.products .card {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+}
+
+@media(max-width:550px) {
+  .products .card {
+    flex: 0 0 250px;
+  }
+}
+  .slider-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.slider-controls button {
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #635bff;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.slider-controls button:hover {
+  background: #635bff;
+  color: white;
+}
+  
+  
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">
+      PHONE<span>HUB.</span>
+    </div>
+
+    <nav>
+      
+      <a href="index.html">หน้าแรก</a>
+      <a href="phones.html">มือถือ</a>
+      <a href="compare.html">เปรียบเทียบ</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <small>SMARTPHONE INFORMATION</small>
+
+    <h1>
+      ค้นหามือถือที่ใช่<br>
+      ในแบบของคุณ
+    </h1>
+
+    <p>
+      โลกของสมาร์ตโฟนอยู่ใกล้แค่ปลายนิ้ว<br>
+      เรารวบรวมข้อมูลมือถือจากหลากหลายแบรนด์
+      ทั้งสเปก ราคา และคุณสมบัติต่าง ๆ
+      เพื่อช่วยให้คุณค้นพบสมาร์ตโฟนที่เหมาะกับตัวเอง
+    </p>
+
+    <button onclick="document.querySelector('#products').scrollIntoView({behavior:'smooth'})">
+      เลือกดูมือถือ →
+    </button>
+
+  </div>
+
+  <div class="hero-visual">
+    <div class="phone-orbit"></div>
+    <div class="phone"></div>
+  </div>
+
+</section>
+
+<!-- PHONE IMAGE SLIDER -->
+
+<section class="phone-slider-section">
+
+  <div class="phone-slider">
+
+    <div class="phone-slider-main">
+
+      <img id="phoneMainSlide"
+           src=""
+           alt="ภาพสมาร์ตโฟน"
+           style="display:none">
+
+      <button class="phone-slider-arrow left"
+              onclick="phoneChangeSlide(-1)">‹</button>
+
+      <button class="phone-slider-arrow right"
+              onclick="phoneChangeSlide(1)">›</button>
+
+    </div>
+
+    <div class="phone-slider-thumbnails"
+         id="phoneThumbnails">
+    </div>
+
+  </div>
+
+</section>
+
+
+<main class="container">
+
+<section id="products">
+  <div class="section-title">
+    <div>
+      <h2>สมาร์ตโฟนแนะนำ</h2>
+      <p>ค้นหาและเลือกดูรายละเอียดมือถือ</p>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <input id="search" placeholder="🔍 ค้นหาชื่อมือถือหรือแบรนด์..."
+      oninput="renderProducts()">
+
+    <select id="brand" onchange="renderProducts()">
+      <option value="ทั้งหมด">ทุกแบรนด์</option>
+      <option>Apple</option>
+      <option>Samsung</option>
+      <option>Xiaomi</option>
+      <option>OPPO</option>
+      <option>vivo</option>
+      <option>realme</option>
+      <option>iQOO</option>
+      <option>OnePlus</option>
+      <option>HONOR</option>
+      <option>HUAWEI</option>
+      <option>TECNO</option>
+      <option>Infinix</option>
+      <option>Motorola</option>
+    </select>
+
+    <select id="sort" onchange="renderProducts()">
+      <option value="default">เรียงตามปกติ</option>
+      <option value="low">ราคาน้อยไปมาก</option>
+      <option value="high">ราคามากไปน้อย</option>
+    </select>
+  </div>
+
+  <div class="slider-controls">
+  <button onclick="scrollPhones(-1)">❮</button>
+  <button onclick="scrollPhones(1)">❯</button>
+</div>
+
+<div class="products" id="productList"></div>
+  
+  <div class="products" id="productList"></div>
+</section>
+
+  
+<section class="features" id="about">
+  <div class="feature">
+    <div class="emoji">📋</div>
+    <h3>ข้อมูลครบถ้วน</h3>
+    <p>รวบรวมข้อมูลสเปกมือถือ ทั้งหน้าจอ ชิปประมวลผล กล้อง และแบตเตอรี่</p>
+  </div>
+
+  <div class="feature">
+    <div class="emoji">🔍</div>
+    <h3>ค้นหาง่าย</h3>
+    <p>ค้นหาชื่อรุ่นและเลือกแบรนด์ที่ต้องการได้อย่างรวดเร็ว</p>
+  </div>
+
+  <div class="feature">
+    <div class="emoji">⚖️</div>
+    <h3>เปรียบเทียบมือถือ</h3>
+    <p>เลือกมือถือเพื่อเปรียบเทียบข้อมูลและรายละเอียดของแต่ละรุ่น</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <b>PHONEHUB.</b><br>
+  เว็บไซต์แนะนำสมาร์ตโฟนเพื่อประกอบการตัดสินใจ<br>
+  © 2026 PHONEHUB. All Rights Reserved.
+</footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-content">
+    <div class="modal-head">
+      <h2 id="modalTitle">รายละเอียดมือถือ</h2>
+      <button class="close" onclick="closeModal()">✕</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+  
+<script src="phones-data.js"></script>
+<script>
+  // JavaScript เดิมของหน้า phones.html
+</script>
+<script>
+
+
+let compareItems = [];
+
+function money(value) {
+ return value.toLocaleString("th-TH") + " บาท";
+}
+
+  // สุ่มมือถือ 5 รุ่นเมื่อเปิดหน้าเว็บ
+function getRandomPhones() {
+  const shuffled = [...phones];
+
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+
+  return shuffled.slice(0, 10);
+}
+
+const randomPhones = getRandomPhones();
+  
+function renderProducts() {
+ const keyword = document.getElementById("search").value.toLowerCase();
+ const brand = document.getElementById("brand").value;
+ const sort = document.getElementById("sort").value;
+
+let result = randomPhones.filter(p =>
+   (p.name.toLowerCase().includes(keyword) ||
+    p.brand.toLowerCase().includes(keyword)) &&
+   (brand === "ทั้งหมด" || p.brand === brand)
+ );
+
+ if(sort === "low") result.sort((a,b)=>a.price-b.price);
+ if(sort === "high") result.sort((a,b)=>b.price-a.price);
+
+ const list = document.getElementById("productList");
+
+ if(result.length === 0) {
+   list.innerHTML = '<div class="empty">ไม่พบข้อมูลมือถือที่ค้นหา</div>';
+   return;
+ }
+
+ list.innerHTML = result.map(p => `
+   <article class="card">
+     <div class="phone-art">
+  <img
+    src="${p.image || ''}"
+    alt="${p.name}"
+    loading="lazy"
+    onerror="this.style.display='none';this.parentElement.classList.add('image-error')"
+  >
+</div>
+     <div class="brand">${p.brand}</div>
+     <h3>${p.name}</h3>
+     <div class="price">${money(p.price)}</div>
+
+     <div class="specs">
+       <div class="spec"><small>ชิปประมวลผล</small><b>${p.cpu}</b></div>
+       <div class="spec"><small>RAM</small><b>${p.ram}</b></div>
+       <div class="spec"><small>ความจุ</small><b>${p.storage}</b></div>
+       <div class="spec"><small>หน้าจอ</small><b>${p.screen}</b></div>
+     </div>
+
+     <div class="card-buttons">
+       <button onclick="showDetail(${p.id})">รายละเอียด</button>
+      <button class="compare" onclick="addCompare(${p.id})">
+  + เปรียบเทียบ
+</button>
+     </div>
+   </article>
+ `).join("");
+}
+
+function showDetail(id) {
+ const p = phones.find(x=>x.id===id);
+
+ document.getElementById("modalTitle").textContent = p.name;
+
+ document.getElementById("modalBody").innerHTML = `
+   <p style="color:#635bff;margin-top:10px">${p.brand}</p>
+   <h2 style="margin:8px 0">${money(p.price)}</h2>
+   <p style="color:#777">${p.description}</p>
+
+   <div class="detail-grid">
+     <div class="detail-item"><small>ชิปประมวลผล</small><b>${p.cpu}</b></div>
+     <div class="detail-item"><small>RAM</small><b>${p.ram}</b></div>
+     <div class="detail-item"><small>ความจุ</small><b>${p.storage}</b></div>
+     <div class="detail-item"><small>หน้าจอ</small><b>${p.screen}</b></div>
+     <div class="detail-item"><small>กล้อง</small><b>${p.camera}</b></div>
+     <div class="detail-item"><small>แบตเตอรี่</small><b>${p.battery}</b></div>
+     <div class="detail-item"><small>ระบบปฏิบัติการ</small><b>${p.os}</b></div>
+     <div class="detail-item"><small>เครือข่าย</small><b>${p.network}</b></div>
+     <div class="detail-item"><small>คะแนนรีวิวตัวอย่าง</small><b>${p.rating}</b></div>
+   </div>
+ `;
+
+ document.getElementById("modal").classList.add("show");
+}
+
+function closeModal() {
+ document.getElementById("modal").classList.remove("show");
+}
+
+function addCompare(id) {
+  let selected = JSON.parse(
+    localStorage.getItem("compareItems") || "[]"
+  );
+
+  if (selected.includes(id)) {
+    window.location.href = "compare.html";
+    return;
+  }
+
+  if (selected.length >= 3) {
+    alert("สามารถเปรียบเทียบได้สูงสุด 3 รุ่น");
+    return;
+  }
+
+  selected.push(id);
+
+  localStorage.setItem(
+    "compareItems",
+    JSON.stringify(selected)
+  );
+
+  window.location.href = "compare.html";
+}
+
+function updateCompare() {
+ const area = document.getElementById("compareList");
+
+ area.innerHTML = compareItems.length
+   ? compareItems.map(id => {
+       const p=phones.find(x=>x.id===id);
+       return `<span>${p.name}</span>`;
+     }).join("")
+   : "ยังไม่ได้เลือกมือถือ";
+
+ document.getElementById("comparisonResult").innerHTML = "";
+}
+
+function clearCompare() {
+ compareItems=[];
+ updateCompare();
+}
+
+function showComparison() {
+ if(compareItems.length < 2) {
+   alert("กรุณาเลือกมือถืออย่างน้อย 2 รุ่น");
+   return;
+ }
+
+ const selected=compareItems.map(id=>phones.find(x=>x.id===id));
+
+ const rows = [
+   ["ราคา",p=>money(p.price)],
+   ["ชิปประมวลผล",p=>p.cpu],
+   ["RAM",p=>p.ram],
+   ["ความจุ",p=>p.storage],
+   ["หน้าจอ",p=>p.screen],
+   ["กล้อง",p=>p.camera],
+   ["แบตเตอรี่",p=>p.battery],
+   ["ระบบปฏิบัติการ",p=>p.os],
+   ["เครือข่าย",p=>p.network],
+   ["คะแนนรีวิว",p=>p.rating]
+ ];
+
+ document.getElementById("comparisonResult").innerHTML=`
+ <div class="table-wrap">
+ <table>
+   <tr><th>รายละเอียด</th>${selected.map(p=>`<th>${p.name}</th>`).join("")}</tr>
+   ${rows.map(row=>`
+     <tr><td><b>${row[0]}</b></td>
+     ${selected.map(p=>`<td>${row[1](p)}</td>`).join("")}</tr>
+   `).join("")}
+ </table>
+ </div>`;
+}
+
+  function scrollPhones(direction) {
+  const slider = document.getElementById("productList");
+
+  slider.scrollBy({
+    left: direction * 300,
+    behavior: "smooth"
+  });
+  }
+  
+renderProducts();
+
+// =================================
+// URL ภาพสำหรับ PHONE SLIDER
+// =================================
+
+const phoneSliderImages = [
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq21BWf1mCpyOUH-tD57BryLRUzak6eHigdLumvXumuQ&s=10",
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBecxU7SMT6pC4pzbt-5GCQ5nYrRlbptuuvbIyDh51Ng&s=10",
+  "ใส่_URL_ภาพที่_3",
+  "ใส่_URL_ภาพที่_4",
+  "ใส่_URL_ภาพที่_5",
+  "ใส่_URL_ภาพที่_6",
+  "ใส่_URL_ภาพที่_7"
+];
+
+let phoneCurrentSlide = 0;
+
+function phoneRenderSlider() {
+
+  const main = document.getElementById("phoneMainSlide");
+  const thumbs = document.getElementById("phoneThumbnails");
+
+  const url = phoneSliderImages[phoneCurrentSlide];
+
+  if (!url || url.startsWith("ใส่_URL")) {
+    main.style.display = "none";
+  } else {
+    main.style.display = "block";
+    main.src = url;
+  }
+
+  thumbs.innerHTML = phoneSliderImages.map((img, index) => `
+    <button class="phone-thumb ${index === phoneCurrentSlide ? 'active' : ''}"
+      onclick="phoneSelectSlide(${index})">
+
+      ${img && !img.startsWith("ใส่_URL")
+        ? `<img src="${img}" alt="ภาพที่ ${index + 1}">`
+        : `<span>${index + 1}</span>`}
+
+    </button>
+  `).join("");
+
+  const active = thumbs.children[phoneCurrentSlide];
+
+  if (active) {
+    active.scrollIntoView({
+      behavior: "smooth",
+      block: "nearest",
+      inline: "nearest"
+    });
+  }
+}
+
+function phoneSelectSlide(index) {
+  phoneCurrentSlide = index;
+  phoneRenderSlider();
+}
+
+function phoneChangeSlide(direction) {
+
+  phoneCurrentSlide =
+    (phoneCurrentSlide + direction + phoneSliderImages.length)
+    % phoneSliderImages.length;
+
+  phoneRenderSlider();
+}
+
+// รองรับการปัดหน้าจอมือถือ
+
+let phoneTouchStartX = 0;
+
+const phoneSliderElement =
+  document.querySelector(".phone-slider-main");
+
+phoneSliderElement.addEventListener("touchstart", e => {
+  phoneTouchStartX = e.changedTouches[0].screenX;
+});
+
+phoneSliderElement.addEventListener("touchend", e => {
+
+  const distance =
+    e.changedTouches[0].screenX - phoneTouchStartX;
+
+  if (Math.abs(distance) > 50) {
+    phoneChangeSlide(distance < 0 ? 1 : -1);
+  }
+});
+
+phoneRenderSlider();
+
+</script>
+</body>
+</html>
