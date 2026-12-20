@@ -707,6 +707,574 @@ footer b {
     transform: none;
   }
 }
+  
+
+/* =================================
+   PHONEHUB INDEX COMPACT DESIGN
+================================= */
+
+/* NAVBAR */
+.nav {
+  padding: 12px 18px;
+}
+
+.logo {
+  font-size: 21px;
+}
+
+nav a {
+  margin-left: 14px;
+  font-size: 12px;
+}
+
+/* HERO */
+.hero {
+  max-width: 1080px;
+  min-height: 300px;
+  margin: 25px auto;
+  padding: 40px;
+  border-radius: 20px;
+  gap: 15px;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero small {
+  padding: 5px 13px;
+  font-size: 10px;
+}
+
+.hero h1 {
+  font-size: clamp(27px,4vw,38px);
+  margin: 13px 0 8px;
+}
+
+.hero p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.hero button {
+  margin-top: 16px;
+  padding: 9px 19px;
+  font-size: 12px;
+}
+
+/* PHONE DECORATION */
+
+
+.phone {
+  width: 100px;
+  height: 190px;
+  border-width: 4px;
+  border-radius: 20px;
+}
+
+.phone-orbit {
+  width: 190px;
+  height: 190px;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1080px;
+  padding: 15px 18px;
+}
+
+/* SECTION TITLE */
+.section-title {
+  margin-bottom: 18px;
+}
+
+.section-title h2 {
+  font-size: 23px;
+}
+
+.section-title p {
+  font-size: 12px;
+}
+
+/* SEARCH TOOLBAR */
+.toolbar {
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.toolbar input,
+.toolbar select {
+  padding: 9px 11px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.toolbar input {
+  min-width: 150px;
+}
+
+/* SLIDER CONTROLS */
+.slider-controls {
+  gap: 7px;
+  margin-bottom: 8px;
+}
+
+.slider-controls button {
+  width: 32px;
+  height: 32px;
+  font-size: 14px;
+}
+
+/* PRODUCT CARDS */
+.products {
+  gap: 13px;
+  padding: 8px 4px 15px;
+}
+
+.products .card {
+  flex: 0 0 245px;
+  padding: 13px;
+  border-radius: 13px;
+}
+
+@media(max-width:550px) {
+  .products .card {
+    flex: 0 0 220px;
+  }
+}
+
+/* PRODUCT IMAGE */
+.phone-art {
+  height: 165px;
+  padding: 9px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+}
+
+.phone-art.image-error::after {
+  font-size: 48px;
+}
+
+/* PRODUCT DETAILS */
+.card .brand {
+  font-size: 10px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 3px 0;
+}
+
+.price {
+  font-size: 17px;
+  margin: 6px 0;
+}
+
+.specs {
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.spec {
+  padding: 7px;
+  border-radius: 6px;
+}
+
+.spec small {
+  font-size: 9px;
+}
+
+.spec b {
+  font-size: 11px;
+}
+
+/* PRODUCT BUTTONS */
+.card-buttons {
+  gap: 6px;
+}
+
+.card button {
+  padding: 8px 3px;
+  font-size: 11px;
+  border-radius: 7px;
+}
+
+/* FEATURES */
+.features {
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.feature {
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.feature .emoji {
+  font-size: 25px;
+}
+
+.feature h3 {
+  font-size: 15px;
+  margin: 8px 0 5px;
+}
+
+.feature p {
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* PHONE IMAGE SLIDER */
+.phone-slider-section {
+  max-width: 900px;
+  margin: 30px auto 40px;
+  padding: 0 18px;
+}
+
+.phone-slider-main {
+  height: 320px;
+  border-radius: 14px;
+}
+
+.phone-slider-arrow {
+  width: 34px;
+  height: 34px;
+  font-size: 20px;
+}
+
+.phone-slider-thumbnails {
+  gap: 8px;
+  padding: 10px 2px;
+}
+
+.phone-thumb {
+  flex: 0 0 75px;
+  height: 70px;
+  padding: 3px;
+  border-radius: 9px;
+}
+
+/* MODAL */
+.modal {
+  padding: 12px;
+}
+
+.modal-content {
+  max-width: 480px;
+  padding: 18px;
+  border-radius: 14px;
+}
+
+.modal-head h2 {
+  font-size: 19px;
+}
+
+.close {
+  width: 30px;
+  height: 30px;
+  font-size: 12px;
+}
+
+.detail-grid {
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.detail-item {
+  padding: 9px;
+  border-radius: 7px;
+}
+
+.detail-item small {
+  font-size: 10px;
+}
+
+.detail-item b {
+  font-size: 12px;
+}
+
+/* FOOTER */
+footer {
+  padding: 25px 15px;
+  font-size: 11px;
+}
+
+footer b {
+  font-size: 17px;
+}
+
+/* MOBILE */
+@media(max-width:800px) {
+  .hero {
+    margin: 18px 12px;
+    padding: 30px 22px;
+    min-height: 260px;
+  }
+
+  .phone {
+    width: 85px;
+    height: 160px;
+  }
+
+  .phone-orbit {
+    width: 155px;
+    height: 155px;
+  }
+}
+
+@media(max-width:550px) {
+  .nav {
+    padding: 10px 12px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  nav a {
+    margin-left: 6px;
+    font-size: 10px;
+  }
+
+  .hero {
+    padding: 25px 17px;
+    flex-direction: column;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero p {
+    font-size: 11px;
+  }
+
+  .hero-visual {
+    height: 160px;
+  }
+
+  .phone {
+    width: 75px;
+    height: 140px;
+  }
+
+  .phone-orbit {
+    width: 140px;
+    height: 140px;
+  }
+
+  .container {
+    padding: 12px;
+  }
+
+  .section-title h2 {
+    font-size: 20px;
+  }
+
+  .toolbar {
+    gap: 7px;
+  }
+
+  .toolbar input {
+    flex: 1 1 100%;
+  }
+
+  .toolbar select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .phone-slider-section {
+    margin: 20px auto 30px;
+    padding: 0 12px;
+  }
+
+  .phone-slider-main {
+    height: 230px;
+  }
+
+  .phone-thumb {
+    flex-basis: 60px;
+    height: 60px;
+  }
+
+  .features {
+    gap: 10px;
+    margin: 25px 0;
+  }
+
+  .feature {
+    padding: 15px;
+  }
+
+  .modal-content {
+    padding: 14px;
+  }
+}
+
+/* =================================
+   FIX ABOUT PAGE - PHONEHUB
+================================= */
+
+/* Slider Section */
+.slider-section {
+  width: 100%;
+  max-width: 1100px;
+  margin: 45px auto 60px;
+  padding: 0 20px;
+  position: relative;
+  display: block;
+  clear: both;
+}
+
+/* Slider Container */
+.slider-section .hero-visual {
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+  min-height: 0;
+  margin: auto;
+  padding: 0;
+  position: relative;
+  display: block;
+}
+
+/* Main Image */
+.slider-section .slider-main {
+  width: 100%;
+  height: 380px;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+.slider-section .slider-main img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Placeholder */
+.slider-section .slider-placeholder {
+  position: absolute;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Arrows */
+.slider-section .slider-arrow {
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  background: white;
+  color: #333;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 3px 12px #0002;
+}
+
+/* Thumbnails */
+.slider-section .slider-thumbnails {
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 15px 5px;
+  position: relative;
+}
+
+/* Thumbnail Images */
+.slider-section .thumb {
+  flex: 0 0 90px;
+  width: 90px;
+  height: 85px;
+  padding: 4px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: white;
+  overflow: hidden;
+}
+
+.slider-section .thumb.active {
+  border-color: #635bff;
+}
+
+.slider-section .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Prevent content overlap */
+.about-grid {
+  position: relative;
+  clear: both;
+  margin-top: 25px;
+}
+
+.about-card,
+.stat-card,
+.feature,
+.step {
+  position: relative;
+}
+
+/* Mobile */
+@media(max-width:700px) {
+
+  .slider-section {
+    margin: 25px auto 40px;
+    padding: 0 15px;
+  }
+
+  .slider-section .hero-visual {
+    width: 100%;
+    height: auto;
+  }
+
+  .slider-section .slider-main {
+    height: 260px;
+  }
+
+  .slider-section .slider-thumbnails {
+    justify-content: flex-start;
+  }
+
+  .slider-section .thumb {
+    flex: 0 0 70px;
+    height: 70px;
+  }
+
+}
+
+/* Small Mobile */
+@media(max-width:400px) {
+
+  .slider-section .slider-main {
+    height: 220px;
+  }
+
+  .slider-section .thumb {
+    flex-basis: 60px;
+    height: 60px;
+  }
+
+}
+
+
 </style>
 </head>
 
@@ -718,6 +1286,7 @@ footer b {
     <nav>
       <a href="index.html">หน้าแรก</a>
       <a href="phones.html">มือถือ</a>
+      <a href="compare.html">เปรียบเทียบ</a>
       <a href="about.html" class="active">เกี่ยวกับเรา</a>
     </nav>
   </div>

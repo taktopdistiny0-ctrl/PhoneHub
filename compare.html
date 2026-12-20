@@ -24,32 +24,45 @@
   box-sizing:border-box;
 }
 
+html {
+  scroll-behavior:smooth;
+}
+
 body {
   font-family:'Kanit',sans-serif;
   background:var(--bg);
   color:var(--dark);
 }
 
+button {
+  font-family:inherit;
+  cursor:pointer;
+}
+
+/* HEADER */
+
 header {
-  background:white;
+  background:rgba(255,255,255,.94);
   border-bottom:1px solid var(--line);
   position:sticky;
   top:0;
   z-index:10;
+  backdrop-filter:blur(12px);
 }
 
 .nav {
   max-width:1150px;
   margin:auto;
-  padding:17px 22px;
+  padding:14px 22px;
   display:flex;
   justify-content:space-between;
   align-items:center;
 }
 
 .logo {
-  font-size:25px;
+  font-size:23px;
   font-weight:700;
+  letter-spacing:-1px;
 }
 
 .logo span {
@@ -59,75 +72,110 @@ header {
 nav a {
   text-decoration:none;
   color:#555;
-  margin-left:18px;
-  font-size:14px;
+  margin-left:20px;
+  font-size:13px;
 }
 
 nav a:hover {
   color:var(--primary);
 }
 
+/* CONTAINER */
+
 .container {
   max-width:1150px;
   margin:auto;
-  padding:35px 22px;
+  padding:20px 22px;
 }
 
+/* HERO */
+
 .hero {
+  position:relative;
+  overflow:hidden;
   background:linear-gradient(120deg,#171923,#34315c);
   color:white;
-  padding:40px;
+  padding:35px 40px;
   border-radius:22px;
-  margin-bottom:30px;
+  margin:15px 0 25px;
+}
+
+.hero::before {
+  content:"";
+  position:absolute;
+  width:250px;
+  height:250px;
+  border-radius:50%;
+  background:#635bff;
+  filter:blur(90px);
+  opacity:.35;
+  right:8%;
+  top:0;
 }
 
 .hero small {
+  position:relative;
   color:#c7c3ff;
   letter-spacing:2px;
+  font-size:10px;
 }
 
 .hero h1 {
+  position:relative;
   font-size:32px;
-  margin:12px 0;
+  margin:12px 0 8px;
 }
 
 .hero p {
+  position:relative;
   color:#ccc;
   line-height:1.8;
+  font-size:13px;
 }
 
+/* SECTION */
+
 .section-title {
-  margin:30px 0 20px;
+  margin:20px 0 15px;
+}
+
+.section-title h2 {
+  font-size:23px;
 }
 
 .section-title p {
   color:var(--muted);
-  font-size:14px;
+  font-size:12px;
 }
+
+/* COMPARE BOX */
 
 .compare-box {
   background:white;
   border:1px solid var(--line);
-  border-radius:17px;
-  padding:20px;
+  border-radius:14px;
+  padding:14px;
 }
+
+/* TABLE */
 
 .table-wrap {
   overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
 }
 
 table {
   width:100%;
-  min-width:650px;
+  min-width:480px;
   border-collapse:collapse;
-  margin-top:15px;
+  margin-top:8px;
 }
 
 th,td {
-  padding:15px;
+  padding:9px 10px;
   border-bottom:1px solid var(--line);
   text-align:center;
-  font-size:14px;
+  font-size:12px;
 }
 
 th {
@@ -138,54 +186,63 @@ td:first-child {
   text-align:left;
   font-weight:500;
   background:#fafaff;
-  min-width:140px;
+  min-width:100px;
+  font-size:12px;
 }
 
+/* PHONE IMAGE */
+
 .phone-image {
-  height:150px;
-  width:130px;
+  height:105px;
+  width:85px;
   object-fit:contain;
 }
 
 .phone-name {
-  font-size:17px;
+  font-size:13px;
   font-weight:600;
+  margin-top:3px;
 }
 
 .price {
   color:var(--primary);
-  font-size:18px;
+  font-size:14px;
   font-weight:600;
 }
+
+/* REMOVE BUTTON */
 
 .remove {
   background:#fff0f0;
   color:#e44;
   border:0;
-  padding:7px 12px;
-  border-radius:8px;
+  padding:5px 9px;
+  border-radius:6px;
   cursor:pointer;
-  margin-top:8px;
+  margin-top:5px;
+  font-size:10px;
 }
+
+/* ACTION BUTTONS */
 
 .actions {
   display:flex;
-  gap:10px;
+  gap:8px;
   flex-wrap:wrap;
-  margin-top:20px;
-}
-
-button {
-  font-family:inherit;
-  cursor:pointer;
+  margin-top:14px;
 }
 
 .action {
   border:0;
   background:var(--primary);
   color:white;
-  padding:12px 20px;
-  border-radius:9px;
+  padding:9px 15px;
+  border-radius:8px;
+  font-size:12px;
+}
+
+.action:hover {
+  opacity:.85;
 }
 
 .secondary {
@@ -193,46 +250,122 @@ button {
   color:#444;
 }
 
+/* EMPTY */
+
 .empty {
   text-align:center;
-  padding:50px 15px;
+  padding:35px 12px;
   color:var(--muted);
 }
 
 .empty div {
-  font-size:55px;
-  margin-bottom:10px;
+  font-size:38px;
+  margin-bottom:8px;
 }
+
+.empty h3 {
+  font-size:16px;
+}
+
+.empty p {
+  font-size:12px;
+}
+
+/* FOOTER */
 
 footer {
   text-align:center;
-  padding:30px;
+  padding:30px 20px;
   background:#171923;
   color:#aaa;
-  font-size:13px;
-  margin-top:50px;
+  font-size:12px;
+  margin-top:30px;
 }
 
 footer b {
   color:white;
 }
 
-@media(max-width:550px) {
+/* MOBILE */
+
+@media(max-width:800px) {
   .hero {
-    padding:25px;
+    padding:30px;
+  }
+}
+
+@media(max-width:550px) {
+  .nav {
+    padding:12px;
+  }
+
+  .logo {
+    font-size:19px;
+  }
+
+  nav a {
+    margin-left:8px;
+    font-size:10px;
+  }
+
+  .container {
+    padding:15px 12px;
+  }
+
+  .hero {
+    padding:25px 18px;
+    margin:12px 0 20px;
+    border-radius:17px;
   }
 
   .hero h1 {
     font-size:25px;
   }
 
-  nav a {
-    margin-left:8px;
-    font-size:12px;
+  .hero p {
+    font-size:11px;
   }
 
-  .container {
-    padding:25px 15px;
+  .section-title h2 {
+    font-size:20px;
+  }
+
+  .compare-box {
+    padding:9px;
+  }
+
+  .phone-image {
+    height:85px;
+    width:70px;
+  }
+
+  .phone-name {
+    font-size:11px;
+  }
+
+  th,td {
+    padding:7px;
+    font-size:10px;
+  }
+
+  td:first-child {
+    min-width:85px;
+    font-size:10px;
+  }
+
+  .remove {
+    padding:4px 7px;
+    font-size:9px;
+  }
+
+  .action {
+    padding:8px 12px;
+    font-size:11px;
+  }
+
+  footer {
+    padding:23px 12px;
+    font-size:11px;
   }
 }
 </style>
@@ -257,7 +390,9 @@ footer b {
 
   <section class="hero">
     <small>SMARTPHONE COMPARISON</small>
+
     <h1>เปรียบเทียบสมาร์ตโฟน</h1>
+
     <p>
       เปรียบเทียบสเปก ราคา และคุณสมบัติของมือถือ
       เพื่อช่วยให้คุณเลือกสมาร์ตโฟนที่เหมาะสม
@@ -265,12 +400,14 @@ footer b {
   </section>
 
   <section>
+
     <div class="section-title">
       <h2>รายการมือถือที่เลือก</h2>
       <p>สามารถเลือกมือถือเพื่อเปรียบเทียบได้สูงสุด 3 รุ่น</p>
     </div>
 
     <div class="compare-box">
+
       <div id="comparisonResult"></div>
 
       <div class="actions">
@@ -282,7 +419,9 @@ footer b {
           ล้างรายการ
         </button>
       </div>
+
     </div>
+
   </section>
 
 </main>
@@ -293,135 +432,143 @@ footer b {
   © 2026 PHONEHUB. All Rights Reserved.
 </footer>
 
-  <script src="phones-data.js"></script>
-<script>
-  // JavaScript ของหน้า compare.html
-</script>
-  
+<script src="phones-data.js"></script>
+
 <script>
 
-
-
+// แปลงราคาเป็นเงินบาท
 function money(value) {
- return value.toLocaleString("th-TH")+" บาท";
+  return Number(value).toLocaleString("th-TH")+" บาท";
 }
 
+// ดึงมือถือที่เลือก
 function getSelected() {
- const ids = JSON.parse(
-   localStorage.getItem("compareItems") || "[]"
- );
+  const ids = JSON.parse(
+    localStorage.getItem("compareItems") || "[]"
+  );
 
- return ids
-   .map(id => phones.find(p => p.id === id))
-   .filter(Boolean);
+  return ids
+    .map(id => phones.find(p => p.id === id))
+    .filter(Boolean);
 }
 
+// แสดงตารางเปรียบเทียบ
 function renderComparison() {
- const selected = getSelected();
- const result = document.getElementById("comparisonResult");
 
- if(selected.length === 0) {
-   result.innerHTML = `
-     <div class="empty">
-       <div>📱</div>
-       <h3>ยังไม่มีมือถือที่เลือก</h3>
-       <p>กรุณาไปเลือกมือถือจากหน้ารายการมือถือก่อน</p>
-     </div>
-   `;
-   return;
- }
+  const selected = getSelected();
+  const result = document.getElementById("comparisonResult");
 
- const fields = [
-   ["แบรนด์","brand"],
-   ["ชื่อรุ่น","name"],
-   ["ราคา","price"],
-   ["ชิปประมวลผล","cpu"],
-   ["RAM","ram"],
-   ["ความจุ","storage"],
-   ["หน้าจอ","screen"],
-   ["กล้อง","camera"],
-   ["แบตเตอรี่","battery"],
-   ["ระบบปฏิบัติการ","os"],
-   ["เครือข่าย","network"],
-   ["คะแนน","rating"]
- ];
+  if(selected.length === 0) {
+    result.innerHTML = `
+      <div class="empty">
+        <div>📱</div>
+        <h3>ยังไม่มีมือถือที่เลือก</h3>
+        <p>กรุณาไปเลือกมือถือจากหน้ารายการมือถือก่อน</p>
+      </div>
+    `;
+    return;
+  }
 
- let html = `
- <div class="table-wrap">
- <table>
- <tr>
-   <th>รายละเอียด</th>
- `;
+  const fields = [
+    ["แบรนด์","brand"],
+    ["ชื่อรุ่น","name"],
+    ["ราคา","price"],
+    ["ชิปประมวลผล","cpu"],
+    ["RAM","ram"],
+    ["ความจุ","storage"],
+    ["หน้าจอ","screen"],
+    ["กล้อง","camera"],
+    ["แบตเตอรี่","battery"],
+    ["ระบบปฏิบัติการ","os"],
+    ["เครือข่าย","network"],
+    ["คะแนน","rating"]
+  ];
 
- selected.forEach(p => {
-   html += `
-     <th>
-       <img class="phone-image"
-            src="${p.image}"
-            onerror="this.style.display='none'"
-            alt="${p.name}">
-       <div class="phone-name">${p.name}</div>
-       <button class="remove"
-               onclick="removeCompare(${p.id})">
-         ลบรุ่นนี้
-       </button>
-     </th>
-   `;
- });
+  let html = `
+    <div class="table-wrap">
+    <table>
+    <tr>
+      <th>รายละเอียด</th>
+  `;
 
- html += `</tr>`;
+  selected.forEach(p => {
+    html += `
+      <th>
+        <img class="phone-image"
+             src="${p.image || ''}"
+             onerror="this.style.display='none'"
+             alt="${p.name}">
 
- fields.forEach(([label,key]) => {
-   html += `<tr><td>${label}</td>`;
+        <div class="phone-name">${p.name}</div>
 
-   selected.forEach(p => {
-     const value = key === "price"
-       ? money(p.price)
-       : p[key];
+        <button class="remove"
+                onclick="removeCompare(${p.id})">
+          ลบรุ่นนี้
+        </button>
+      </th>
+    `;
+  });
 
-     html += `
-       <td class="${key === 'price' ? 'price' : ''}">
-         ${value}
-       </td>
-     `;
-   });
+  html += `</tr>`;
 
-   html += `</tr>`;
- });
+  fields.forEach(([label,key]) => {
+    html += `<tr><td>${label}</td>`;
 
- html += `</table></div>`;
+    selected.forEach(p => {
+      const value = key === "price"
+        ? money(p.price)
+        : (p[key] ?? "-");
 
- result.innerHTML = html;
+      html += `
+        <td class="${key === 'price' ? 'price' : ''}">
+          ${value}
+        </td>
+      `;
+    });
+
+    html += `</tr>`;
+  });
+
+  html += `</table></div>`;
+
+  result.innerHTML = html;
 }
 
+// ลบมือถือ
 function removeCompare(id) {
- let ids = JSON.parse(
-   localStorage.getItem("compareItems") || "[]"
- );
 
- ids = ids.filter(x => x !== id);
+  let ids = JSON.parse(
+    localStorage.getItem("compareItems") || "[]"
+  );
 
- localStorage.setItem(
-   "compareItems",
-   JSON.stringify(ids)
- );
+  ids = ids.filter(x => x !== id);
 
- renderComparison();
+  localStorage.setItem(
+    "compareItems",
+    JSON.stringify(ids)
+  );
+
+  renderComparison();
 }
 
+// ล้างรายการทั้งหมด
 function clearCompare() {
- if(!confirm("ต้องการล้างรายการเปรียบเทียบทั้งหมดหรือไม่?")) {
-   return;
- }
 
- localStorage.removeItem("compareItems");
- renderComparison();
+  if(!confirm("ต้องการล้างรายการเปรียบเทียบทั้งหมดหรือไม่?")) {
+    return;
+  }
+
+  localStorage.removeItem("compareItems");
+
+  renderComparison();
 }
 
+// กลับไปเลือกมือถือ
 function goPhones() {
- window.location.href = "phones.html";
+  window.location.href = "phones.html";
 }
 
+// เริ่มแสดงตาราง
 renderComparison();
 
 </script>
