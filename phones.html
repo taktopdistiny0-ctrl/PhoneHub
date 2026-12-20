@@ -1082,6 +1082,223 @@ footer b {
   }
 }
 
+/* ================================
+   PHONEHUB RESPONSIVE DESIGN
+================================ */
+
+/* ปรับพื้นฐานทุกอุปกรณ์ */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ปรับความกว้างเนื้อหาหลัก */
+.container,
+header,
+main,
+section,
+footer {
+    max-width: 100%;
+}
+
+/* ตัวอักษรปรับขนาดตามหน้าจอ */
+h1 {
+    font-size: clamp(25px, 4vw, 43px);
+}
+
+h2 {
+    font-size: clamp(20px, 3vw, 30px);
+}
+
+p {
+    font-size: clamp(12px, 1.5vw, 15px);
+}
+
+/* ปรับช่องค้นหาและปุ่ม */
+input,
+select,
+button {
+    max-width: 100%;
+}
+
+/* ปรับ Grid ให้ยืดหยุ่น */
+.products,
+.features,
+.stats,
+.about-grid,
+.steps {
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+
+/* ตารางเปรียบเทียบเลื่อนด้านข้าง */
+.table-wrapper,
+.compare-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* ================================
+   TABLET
+================================ */
+@media (max-width: 900px) {
+
+    .container {
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero {
+        padding: 35px 30px;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .products,
+    .features,
+    .stats,
+    .about-grid,
+    .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .slider-main {
+        max-width: 100%;
+    }
+}
+
+/* ================================
+   MOBILE
+================================ */
+@media (max-width: 600px) {
+
+    .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    /* เมนู */
+    header {
+        padding: 10px 14px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    /* ส่วนหัวเว็บไซต์ */
+    .hero {
+        margin: 15px auto;
+        padding: 25px 20px;
+        min-height: auto;
+        border-radius: 18px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    /* เปลี่ยน Grid เป็น 1 คอลัมน์ */
+    .products,
+    .features,
+    .stats,
+    .about-grid,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    /* รูปภาพ */
+    .slider-main {
+        width: 100%;
+        height: 230px;
+    }
+
+    .slider-thumbnails img {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* กล่องเนื้อหา */
+    .card,
+    .feature-card,
+    .about-card,
+    .step-card {
+        padding: 16px;
+    }
+
+    /* ตาราง */
+    table {
+        min-width: 480px;
+    }
+
+    /* ปุ่มและช่องค้นหา */
+    button,
+    input,
+    select {
+        font-size: 14px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 20px 14px;
+        text-align: center;
+    }
+}
+
+/* ================================
+   SMALL MOBILE
+================================ */
+@media (max-width: 380px) {
+
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 7px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+}
+
 
   
 </style>
