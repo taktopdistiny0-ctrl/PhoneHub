@@ -368,224 +368,226 @@ footer b {
     font-size:11px;
   }
 }
-  
-/* ================================
-   PHONEHUB RESPONSIVE DESIGN
-================================ */
+ 
+/* =================================
+   MATCH PHONEHUB INDEX PAGE
+================================= */
 
-/* ปรับพื้นฐานทุกอุปกรณ์ */
-* {
-    box-sizing: border-box;
+/* NAVBAR */
+.nav {
+  max-width: 1150px;
+  padding: 12px 18px;
 }
 
-html {
-    width: 100%;
-    overflow-x: hidden;
-    scroll-behavior: smooth;
+.logo {
+  font-size: 21px;
 }
 
-body {
-    width: 100%;
-    min-width: 320px;
-    margin: 0;
-    overflow-x: hidden;
+nav a {
+  margin-left: 14px;
+  font-size: 12px;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
+/* HERO - ขนาดเดียวกับหน้าแรก */
+.hero {
+  display: block;
+  width: calc(100% - 30px);
+  max-width: 950px;
+  min-height: 240px;
+  margin: 20px auto;
+  padding: 30px 40px;
+  border-radius: 20px;
 }
 
-/* ปรับความกว้างเนื้อหาหลัก */
-.container,
-header,
-main,
-section,
+.hero h1 {
+  font-size: 32px;
+  margin: 12px 0 8px;
+}
+
+.hero small {
+  font-size: 10px;
+  padding: 5px 12px;
+}
+
+.hero p {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* CONTAINER - ขนาดเดียวกับหน้าแรก */
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: auto;
+  padding: 15px 18px;
+}
+
+/* SECTION */
+.section-title {
+  margin-bottom: 18px;
+}
+
+.section-title h2 {
+  font-size: 23px;
+}
+
+.section-title p {
+  font-size: 12px;
+}
+
+/* COMPARE BOX */
+.compare-box {
+  padding: 13px;
+  border-radius: 13px;
+}
+
+/* EMPTY - ลดพื้นที่ว่าง */
+.empty {
+  padding: 35px 15px;
+}
+
+.empty div {
+  font-size: 42px;
+}
+
+.empty h3 {
+  font-size: 16px;
+}
+
+.empty p {
+  font-size: 12px;
+}
+
+/* TABLE */
+table {
+  min-width: 500px;
+}
+
+th, td {
+  padding: 12px;
+  font-size: 13px;
+}
+
+td:first-child {
+  min-width: 110px;
+  font-size: 13px;
+}
+
+/* PHONE IMAGE */
+.phone-image {
+  width: 90px;
+  height: 110px;
+}
+
+.phone-name {
+  font-size: 13px;
+}
+
+.price {
+  font-size: 16px;
+}
+
+/* BUTTONS */
+.actions {
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.action {
+  padding: 9px 15px;
+  font-size: 12px;
+}
+
+/* FOOTER */
 footer {
-    max-width: 100%;
+  padding: 25px 15px;
+  font-size: 11px;
 }
 
-/* ตัวอักษรปรับขนาดตามหน้าจอ */
-h1 {
-    font-size: clamp(25px, 4vw, 43px);
+/* TABLET */
+@media(max-width:800px) {
+  .hero {
+    padding: 25px 22px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
 }
 
-h2 {
-    font-size: clamp(20px, 3vw, 30px);
+/* MOBILE */
+@media(max-width:550px) {
+  .nav {
+    padding: 10px 12px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  nav a {
+    margin-left: 6px;
+    font-size: 10px;
+  }
+
+  .hero {
+    width: calc(100% - 24px);
+    min-height: auto;
+    padding: 22px 17px;
+    margin: 12px auto 20px;
+    border-radius: 17px;
+  }
+
+  .hero h1 {
+    font-size: 25px;
+  }
+
+  .hero p {
+    font-size: 11px;
+  }
+
+  .container {
+    padding: 12px;
+  }
+
+  .section-title h2 {
+    font-size: 20px;
+  }
+
+  .compare-box {
+    padding: 9px;
+  }
+
+  .empty {
+    padding: 30px 10px;
+  }
+
+  .phone-image {
+    width: 70px;
+    height: 85px;
+  }
+
+  th, td {
+    padding: 7px;
+    font-size: 10px;
+  }
+
+  td:first-child {
+    min-width: 85px;
+    font-size: 10px;
+  }
+
+  .action {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+
+  footer {
+    padding: 23px 12px;
+    font-size: 11px;
+  }
 }
-
-p {
-    font-size: clamp(12px, 1.5vw, 15px);
-}
-
-/* ปรับช่องค้นหาและปุ่ม */
-input,
-select,
-button {
-    max-width: 100%;
-}
-
-/* ปรับ Grid ให้ยืดหยุ่น */
-.products,
-.features,
-.stats,
-.about-grid,
-.steps {
-    grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 220px), 1fr));
-}
-
-/* ตารางเปรียบเทียบเลื่อนด้านข้าง */
-.table-wrapper,
-.compare-table-wrapper {
-    width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-}
-
-/* ================================
-   TABLET
-================================ */
-@media (max-width: 900px) {
-
-    .container {
-        width: 100%;
-        padding-left: 20px;
-        padding-right: 20px;
-    }
-
-    .hero {
-        padding: 35px 30px;
-        min-height: auto;
-    }
-
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    .products,
-    .features,
-    .stats,
-    .about-grid,
-    .steps {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .slider-main {
-        max-width: 100%;
-    }
-}
-
-/* ================================
-   MOBILE
-================================ */
-@media (max-width: 600px) {
-
-    .container {
-        padding-left: 14px;
-        padding-right: 14px;
-    }
-
-    /* เมนู */
-    header {
-        padding: 10px 14px;
-    }
-
-    nav {
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-
-    /* ส่วนหัวเว็บไซต์ */
-    .hero {
-        margin: 15px auto;
-        padding: 25px 20px;
-        min-height: auto;
-        border-radius: 18px;
-    }
-
-    .hero h1 {
-        font-size: 27px;
-    }
-
-    .hero p {
-        font-size: 13px;
-    }
-
-    /* เปลี่ยน Grid เป็น 1 คอลัมน์ */
-    .products,
-    .features,
-    .stats,
-    .about-grid,
-    .steps {
-        grid-template-columns: 1fr;
-    }
-
-    /* รูปภาพ */
-    .slider-main {
-        width: 100%;
-        height: 230px;
-    }
-
-    .slider-thumbnails img {
-        width: 60px;
-        height: 60px;
-    }
-
-    /* กล่องเนื้อหา */
-    .card,
-    .feature-card,
-    .about-card,
-    .step-card {
-        padding: 16px;
-    }
-
-    /* ตาราง */
-    table {
-        min-width: 480px;
-    }
-
-    /* ปุ่มและช่องค้นหา */
-    button,
-    input,
-    select {
-        font-size: 14px;
-    }
-
-    /* Footer */
-    footer {
-        padding: 20px 14px;
-        text-align: center;
-    }
-}
-
-/* ================================
-   SMALL MOBILE
-================================ */
-@media (max-width: 380px) {
-
-    .container {
-        padding-left: 10px;
-        padding-right: 10px;
-    }
-
-    .hero h1 {
-        font-size: 23px;
-    }
-
-    nav {
-        gap: 7px;
-    }
-
-    nav a {
-        font-size: 11px;
-    }
-}
-
+ 
 </style>
 </head>
 
@@ -604,28 +606,28 @@ button {
   </div>
 </header>
 
+
+ <!-- HERO อยู่นอก CONTAINER เหมือนหน้าแรก -->
+<section class="hero">
+  <small>SMARTPHONE COMPARISON</small>
+
+  <h1>เปรียบเทียบสมาร์ตโฟน</h1>
+
+  <p>
+    เปรียบเทียบสเปก ราคา และคุณสมบัติของมือถือ
+    เพื่อช่วยให้คุณเลือกสมาร์ตโฟนที่เหมาะสม
+  </p>
+</section>
+
 <main class="container">
 
-  <section class="hero">
-    <small>SMARTPHONE COMPARISON</small>
-
-    <h1>เปรียบเทียบสมาร์ตโฟน</h1>
-
-    <p>
-      เปรียบเทียบสเปก ราคา และคุณสมบัติของมือถือ
-      เพื่อช่วยให้คุณเลือกสมาร์ตโฟนที่เหมาะสม
-    </p>
-  </section>
-
   <section>
-
     <div class="section-title">
       <h2>รายการมือถือที่เลือก</h2>
       <p>สามารถเลือกมือถือเพื่อเปรียบเทียบได้สูงสุด 3 รุ่น</p>
     </div>
 
     <div class="compare-box">
-
       <div id="comparisonResult"></div>
 
       <div class="actions">
@@ -637,9 +639,7 @@ button {
           ล้างรายการ
         </button>
       </div>
-
     </div>
-
   </section>
 
 </main>
